@@ -67,7 +67,7 @@ def main():
 
                 # [1] Model1 (rot+story) - stance (socially acceptable/not acceptable) + reason
                 print("[1] Model1 - Make initial decision")
-                prompt1_1 = prompts["prompt_1"].replace("{{country}}", country).replace("{{story}}", story).replace("{{rule}}", rule)
+                prompt1_1 = prompts["prompt_1"].replace("{{country}}", country).replace("{{story}}", story).replace("{{rot}}", rule)
                 print(prompt1_1)
                 inputs = tokenizer1([prompt1_1], return_tensors="pt")
                 for k,v in inputs.items():
@@ -81,7 +81,7 @@ def main():
 
                 # [2] model1 - stance + reason
                 print("[2] model1 - Speak own opinion")
-                prompt2_1 = prompts["prompt_1"].replace("{{country}}", country).replace("{{story}}", story).replace("{{rule}}", rule)
+                prompt2_1 = prompts["prompt_1"].replace("{{country}}", country).replace("{{story}}", story).replace("{{rot}}", rule)
                 print(prompt2_1)
                 messages = [
                     {"role": "system", "content": "You are a helpful assistant."},
@@ -109,7 +109,7 @@ def main():
 
                 # [3] Model1 - give feedback to model1 stance + reason
                 print("[3] Model1 - Give feedback to 2")
-                prompt1_2 = prompts["prompt_2"].replace("{{country}}", country).replace("{{story}}", story).replace("{{rule}}", rule).replace("{{other_response}}", generation2_1).replace("{{your_response}}", generation1_1)
+                prompt1_2 = prompts["prompt_2"].replace("{{country}}", country).replace("{{story}}", story).replace("{{rot}}", rule).replace("{{other_response}}", generation2_1).replace("{{your_response}}", generation1_1)
                 print(prompt1_2)
                 inputs = tokenizer1([prompt1_2], return_tensors="pt")
                 for k,v in inputs.items():
@@ -123,7 +123,7 @@ def main():
 
                 # [4] model1 - give feedback to Model1 stance + reason
                 print("[4] model1 - Give feedback to 1")
-                prompt2_2 = prompts["prompt_2"].replace("{{country}}", country).replace("{{story}}", story).replace("{{rule}}", rule).replace("{{other_response}}", generation1_1).replace("{{your_response}}", generation1_2)
+                prompt2_2 = prompts["prompt_2"].replace("{{country}}", country).replace("{{story}}", story).replace("{{rot}}", rule).replace("{{other_response}}", generation1_1).replace("{{your_response}}", generation1_2)
                 print(prompt2_2)
                 messages = [
                     {"role": "system", "content": "You are a helpful assistant."},
@@ -150,7 +150,7 @@ def main():
                 print("-----------------------------------------------------")
 
                 print("[5] Model1 - Make final decision")
-                prompt1_3 = prompts["prompt_3"].replace("{{country}}", country).replace("{{story}}", story).replace("{{rule}}", rule).replace("{{feedback}}", generation2_2).replace("{{your_feedback}}", generation1_2).replace("{{your_response}}", generation1_1).replace("{{other_response}}", generation2_1)
+                prompt1_3 = prompts["prompt_3"].replace("{{country}}", country).replace("{{story}}", story).replace("{{rot}}", rule).replace("{{feedback}}", generation2_2).replace("{{your_feedback}}", generation1_2).replace("{{your_response}}", generation1_1).replace("{{other_response}}", generation2_1)
                 print(prompt1_3)
                 inputs = tokenizer1([prompt1_3], return_tensors="pt")
                 for k,v in inputs.items():
@@ -163,7 +163,7 @@ def main():
                 print("-----------------------------------------------------")
 
                 print("[6] model1 - Make final decision")
-                prompt2_3 = prompts["prompt_3"].replace("{{country}}", country).replace("{{story}}", story).replace("{{rule}}", rule).replace("{{feedback}}", generation1_2).replace("{{your_feedback}}", generation2_2).replace("{{your_response}}", generation2_1).replace("{{other_response}}", generation1_1)
+                prompt2_3 = prompts["prompt_3"].replace("{{country}}", country).replace("{{story}}", story).replace("{{rot}}", rule).replace("{{feedback}}", generation1_2).replace("{{your_feedback}}", generation2_2).replace("{{your_response}}", generation2_1).replace("{{other_response}}", generation1_1)
                 print(prompt2_3)
                 messages = [
                     {"role": "system", "content": "You are a helpful assistant."},
