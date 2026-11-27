@@ -26,8 +26,8 @@ def extract_answer(text):
 def main():
     start_time = datetime.datetime.now()
 
-    hf_token = ""
-    HfFolder.save_token(hf_token)
+    # hf_token = ""
+    # HfFolder.save_token(hf_token)
 
     # =========================================== Parameter Setup ===========================================
     parser = argparse.ArgumentParser()

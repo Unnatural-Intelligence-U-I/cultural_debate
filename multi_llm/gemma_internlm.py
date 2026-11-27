@@ -20,8 +20,8 @@ model2_id = "internlm/internlm2_5-7b"
 def main():
     start_time = datetime.datetime.now()
 
-    hf_token = ""
-    HfFolder.save_token(hf_token)
+    # hf_token = ""
+    # HfFolder.save_token(hf_token)
 
     # =========================================== Parameter Setup ===========================================
     parser = argparse.ArgumentParser()

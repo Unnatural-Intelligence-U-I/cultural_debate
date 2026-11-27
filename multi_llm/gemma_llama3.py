@@ -20,8 +20,8 @@ model2_id = "meta-llama/Meta-Llama-3-8B-Instruct"
 def main():
     start_time = datetime.datetime.now()
 
-    hf_token = ""
-    HfFolder.save_token(hf_token)
+    # hf_token = ""
+    # HfFolder.save_token(hf_token)
 
     # =========================================== Parameter Setup ===========================================
     parser = argparse.ArgumentParser()

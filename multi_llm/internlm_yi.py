@@ -20,8 +20,8 @@ model2_id = '01-ai/Yi-1.5-9B-Chat'
 def main():
     start_time = datetime.datetime.now()
 
-    hf_token = ""
-    HfFolder.save_token(hf_token)
+    # hf_token = ""
+    # HfFolder.save_token(hf_token)
 
     # =========================================== Parameter Setup ===========================================
     parser = argparse.ArgumentParser()
