@@ -13,8 +13,8 @@ own_cache_dir = ""
 os.environ["HF_HOME"] = own_cache_dir
 os.environ["HF_DATASETS"] = own_cache_dir
 
-model1_id = "google/gemma-2-9b-it"
-model2_id = "SeaLLMs/SeaLLMs-v3-7B-Chat"
+model1_id = "/kaggle/input/datasets/elliecunningham/gemma-2-9b-preloaded/gemma-2-9b"
+model2_id = "/kaggle/input/datasets/elliecunningham/seallms-v3-7b-preloaded/SeaLLMs-v3-7B"
 
 
 def main():

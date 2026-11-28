@@ -13,8 +13,8 @@ own_cache_dir = ""
 os.environ["HF_HOME"] = own_cache_dir
 os.environ["HF_DATASETS"] = own_cache_dir
 
-model1_id = "meta-llama/Meta-Llama-3-8B-Instruct"
-model2_id = "CohereForAI/aya-23-8B"
+model1_id = "/kaggle/input/datasets/elliecunningham/meta-llama-3-8b-preloaded/meta-llama/Meta-Llama-3-8B"
+model2_id = "/kaggle/input/datasets/elliecunningham/aya-23-8b-preloaded/aya-23-8B"
 
 def extract_answer(text):
     if "<|CHATBOT_TOKEN|>" in text:

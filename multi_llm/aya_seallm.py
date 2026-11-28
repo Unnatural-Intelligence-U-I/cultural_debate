@@ -14,8 +14,8 @@ os.environ["HF_HOME"] = own_cache_dir
 os.environ["HF_DATASETS"] = own_cache_dir
 
 
-model1_id = "CohereForAI/aya-23-8B"
-model2_id = "SeaLLMs/SeaLLMs-v3-7B-Chat"
+model1_id = "/kaggle/input/datasets/elliecunningham/aya-23-8b-preloaded/aya-23-8B"
+model2_id = "/kaggle/input/datasets/elliecunningham/seallms-v3-7b-preloaded/SeaLLMs-v3-7B"
 
 def extract_text_after_header(text):
     if "assistant<|end_header_id|>" in text:

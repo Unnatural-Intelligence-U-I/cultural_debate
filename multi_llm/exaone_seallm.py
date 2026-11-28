@@ -13,8 +13,8 @@ own_cache_dir = ""
 os.environ["HF_HOME"] = own_cache_dir
 os.environ["HF_DATASETS"] = own_cache_dir
 
-model1_id = "LGAI-EXAONE/EXAONE-3.0-7.8B-Instruct"
-model2_id = "SeaLLMs/SeaLLMs-v3-7B-Chat"
+model1_id = "/kaggle/input/datasets/elliecunningham/exaone-3-0-7-8b-instruct-preloaded/EXAONE-3.0-7.8B-Instruct"
+model2_id = "/kaggle/input/datasets/elliecunningham/seallms-v3-7b-preloaded/SeaLLMs-v3-7B"
 
 
 def extract_answer(text):
