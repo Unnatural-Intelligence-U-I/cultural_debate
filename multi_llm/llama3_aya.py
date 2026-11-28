@@ -4,7 +4,6 @@ import jsonlines
 import os
 import argparse
 from transformers import AutoTokenizer, AutoModelForCausalLM, pipeline
-from huggingface_hub.hf_api import HfFolder
 from prompt import prompts
 from utils import country_capitalized_mapping, parse_final_answer, parse_response
 
